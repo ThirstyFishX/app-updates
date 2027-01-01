@@ -1,3 +1,3 @@
 # app-updates
 
-Update files for an app. They are encrypted and only the app can use them. There is nothing to install here.
+A small signed note for [Affixsmith Plus+](https://github.com/ThirstyFishX/affixsmith-plus): the newest version, and which parts are switched off. Only the app reads it. There is nothing to install here.
